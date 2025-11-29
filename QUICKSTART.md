@@ -72,7 +72,7 @@ curl http://localhost:8000/users \
 ## Troubleshooting
 
 **Backend won't start:**
-- Ensure Python 3.8+ is installed: `python3 --version`
+- Ensure Python 3.13+ is installed: `python3 --version`
 - Check if port 8000 is available
 - Verify all dependencies are installed: `pip list`
 

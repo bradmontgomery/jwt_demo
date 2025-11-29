@@ -164,7 +164,7 @@ This project is ready for:
 - ✅ Technical interviews preparation
 - ✅ Academic coursework
 
-## �� Notes
+## Notes
 
 - All code is educational and well-annotated
 - Security warnings included throughout
