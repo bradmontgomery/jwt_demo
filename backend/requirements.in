@@ -1,0 +1,13 @@
+# API requirements
+fastapi
+uvicorn[standard]
+pyjwt
+pydantic
+python-multipart
+
+# Dev requirements
+black 
+flake8
+isort 
+pytest
+pip-tools
